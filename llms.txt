@@ -1,0 +1,18 @@
+# UnlimitedBD NetOps Tank
+
+> Store and search an operator-maintained local knowledge base of runbooks and troubleshooting notes with revision tracking and deterministic lexical ranking.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Local SQLite database and operations to insert/update documents, retrieve by ID and search terms.
+
+Outputs: Current document revision, ranked matching IDs with counts and explicitly requested document text.
+
+Limits: Local lexical retrieval only, no embeddings, LLMs, live device access or automatic execution of runbooks. Notes are untrusted data and can contain confidential information.

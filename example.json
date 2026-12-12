@@ -1,0 +1,32 @@
+{
+  "operations": [
+    {
+      "action": "put",
+      "id": "demo-a",
+      "title": "Interface health",
+      "body": "Check interface errors and drops",
+      "tags": [
+        "network",
+        "health"
+      ]
+    },
+    {
+      "action": "put",
+      "id": "demo-b",
+      "title": "Storage health",
+      "body": "Review pool status",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "action": "search",
+      "query": "interface errors",
+      "k": 5
+    },
+    {
+      "action": "get",
+      "id": "demo-a"
+    }
+  ]
+}
